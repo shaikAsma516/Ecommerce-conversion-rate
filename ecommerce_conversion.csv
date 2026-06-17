@@ -1,0 +1,301 @@
+User_ID,Traffic_Source,Device,Product_Category,Pages_Viewed,Time_Spent_Min,Added_To_Cart,Purchased
+1001,Organic Search,Desktop,Electronics,9,5,No,No
+1002,Direct,Mobile,Beauty,8,1,No,No
+1003,Instagram Ads,Mobile,Home,8,15,Yes,Yes
+1004,Direct,Mobile,Beauty,8,13,No,No
+1005,Google Ads,Mobile,Beauty,10,11,Yes,Yes
+1006,Instagram Ads,Mobile,Home,12,15,Yes,Yes
+1007,Organic Search,Desktop,Electronics,5,17,Yes,No
+1008,Instagram Ads,Mobile,Electronics,4,3,Yes,No
+1009,Direct,Desktop,Home,3,14,Yes,No
+1010,Instagram Ads,Desktop,Beauty,9,7,Yes,Yes
+1011,Instagram Ads,Desktop,Beauty,10,12,Yes,Yes
+1012,Instagram Ads,Desktop,Clothing,3,3,Yes,Yes
+1013,Direct,Mobile,Beauty,8,9,Yes,No
+1014,Direct,Mobile,Beauty,6,14,No,No
+1015,Instagram Ads,Mobile,Electronics,9,19,Yes,No
+1016,Direct,Desktop,Home,6,13,Yes,Yes
+1017,Direct,Mobile,Clothing,2,3,Yes,No
+1018,Organic Search,Desktop,Home,10,19,No,No
+1019,Direct,Desktop,Clothing,11,15,Yes,No
+1020,Google Ads,Desktop,Beauty,3,18,No,No
+1021,Google Ads,Desktop,Beauty,3,11,Yes,No
+1022,Instagram Ads,Mobile,Beauty,8,13,Yes,No
+1023,Google Ads,Desktop,Home,11,11,Yes,Yes
+1024,Instagram Ads,Desktop,Beauty,11,15,Yes,Yes
+1025,Instagram Ads,Mobile,Home,11,12,Yes,No
+1026,Direct,Mobile,Home,12,4,Yes,No
+1027,Instagram Ads,Mobile,Electronics,9,15,No,No
+1028,Instagram Ads,Mobile,Home,9,20,No,No
+1029,Organic Search,Desktop,Electronics,9,13,Yes,Yes
+1030,Direct,Desktop,Beauty,7,18,Yes,Yes
+1031,Instagram Ads,Desktop,Electronics,5,11,No,No
+1032,Google Ads,Mobile,Home,8,13,No,No
+1033,Direct,Desktop,Electronics,4,7,No,No
+1034,Instagram Ads,Desktop,Beauty,12,5,Yes,Yes
+1035,Organic Search,Mobile,Clothing,10,12,Yes,Yes
+1036,Google Ads,Mobile,Electronics,12,8,Yes,No
+1037,Google Ads,Desktop,Electronics,11,2,No,No
+1038,Organic Search,Mobile,Electronics,4,9,Yes,No
+1039,Google Ads,Desktop,Home,7,18,Yes,No
+1040,Google Ads,Desktop,Home,3,2,Yes,No
+1041,Instagram Ads,Mobile,Electronics,2,10,Yes,No
+1042,Organic Search,Mobile,Clothing,7,9,No,No
+1043,Direct,Mobile,Beauty,9,17,Yes,Yes
+1044,Organic Search,Desktop,Electronics,5,12,No,No
+1045,Organic Search,Mobile,Electronics,7,14,No,No
+1046,Direct,Mobile,Home,10,9,Yes,Yes
+1047,Google Ads,Desktop,Electronics,3,16,No,No
+1048,Organic Search,Desktop,Clothing,12,2,Yes,No
+1049,Google Ads,Desktop,Home,12,19,Yes,Yes
+1050,Google Ads,Mobile,Clothing,3,9,No,No
+1051,Instagram Ads,Desktop,Home,8,14,No,No
+1052,Google Ads,Mobile,Clothing,11,18,Yes,Yes
+1053,Organic Search,Desktop,Beauty,5,9,Yes,No
+1054,Organic Search,Mobile,Beauty,3,6,Yes,Yes
+1055,Instagram Ads,Mobile,Electronics,10,5,Yes,No
+1056,Instagram Ads,Mobile,Clothing,11,10,Yes,No
+1057,Google Ads,Mobile,Home,4,8,No,No
+1058,Instagram Ads,Desktop,Clothing,2,17,No,No
+1059,Direct,Desktop,Beauty,7,12,No,No
+1060,Instagram Ads,Mobile,Electronics,9,13,Yes,Yes
+1061,Instagram Ads,Desktop,Beauty,5,8,Yes,No
+1062,Direct,Desktop,Electronics,10,17,No,No
+1063,Google Ads,Mobile,Beauty,4,20,No,No
+1064,Organic Search,Mobile,Electronics,12,5,No,No
+1065,Instagram Ads,Mobile,Beauty,5,13,No,No
+1066,Direct,Mobile,Beauty,4,18,No,No
+1067,Direct,Desktop,Electronics,8,20,Yes,Yes
+1068,Google Ads,Mobile,Clothing,5,6,No,No
+1069,Organic Search,Desktop,Electronics,8,18,No,No
+1070,Organic Search,Mobile,Home,3,8,Yes,No
+1071,Direct,Desktop,Electronics,4,5,Yes,Yes
+1072,Direct,Desktop,Beauty,10,19,Yes,Yes
+1073,Instagram Ads,Mobile,Electronics,3,15,No,No
+1074,Google Ads,Desktop,Home,5,12,No,No
+1075,Organic Search,Mobile,Home,3,1,No,No
+1076,Direct,Mobile,Home,12,12,Yes,Yes
+1077,Organic Search,Desktop,Beauty,5,3,Yes,No
+1078,Direct,Desktop,Clothing,4,2,No,No
+1079,Organic Search,Desktop,Electronics,10,20,Yes,Yes
+1080,Organic Search,Desktop,Electronics,2,4,Yes,No
+1081,Organic Search,Mobile,Home,2,7,No,No
+1082,Instagram Ads,Mobile,Clothing,6,14,Yes,Yes
+1083,Direct,Mobile,Clothing,6,7,Yes,Yes
+1084,Organic Search,Desktop,Home,6,18,Yes,Yes
+1085,Instagram Ads,Mobile,Electronics,4,9,No,No
+1086,Instagram Ads,Desktop,Clothing,2,4,Yes,No
+1087,Organic Search,Mobile,Beauty,9,6,No,No
+1088,Google Ads,Mobile,Beauty,12,9,Yes,No
+1089,Instagram Ads,Mobile,Clothing,6,1,Yes,No
+1090,Instagram Ads,Desktop,Electronics,8,13,No,No
+1091,Google Ads,Mobile,Electronics,12,10,No,No
+1092,Instagram Ads,Mobile,Home,12,4,No,No
+1093,Organic Search,Desktop,Beauty,5,4,Yes,No
+1094,Instagram Ads,Desktop,Home,6,6,No,No
+1095,Google Ads,Mobile,Clothing,5,4,Yes,No
+1096,Direct,Mobile,Electronics,5,15,No,No
+1097,Direct,Mobile,Beauty,11,17,No,No
+1098,Direct,Mobile,Electronics,6,8,Yes,Yes
+1099,Instagram Ads,Mobile,Home,8,18,No,No
+1100,Instagram Ads,Desktop,Clothing,10,19,Yes,Yes
+1101,Direct,Desktop,Home,4,9,No,No
+1102,Direct,Mobile,Beauty,8,10,Yes,Yes
+1103,Organic Search,Desktop,Home,9,10,No,No
+1104,Direct,Desktop,Clothing,6,4,Yes,Yes
+1105,Google Ads,Desktop,Electronics,8,4,Yes,No
+1106,Organic Search,Desktop,Beauty,12,5,Yes,Yes
+1107,Instagram Ads,Desktop,Home,7,8,No,No
+1108,Organic Search,Mobile,Electronics,9,2,Yes,No
+1109,Organic Search,Mobile,Beauty,5,6,Yes,Yes
+1110,Google Ads,Desktop,Home,5,4,Yes,Yes
+1111,Organic Search,Desktop,Clothing,10,2,Yes,No
+1112,Organic Search,Desktop,Home,5,10,No,No
+1113,Instagram Ads,Mobile,Beauty,7,4,Yes,Yes
+1114,Google Ads,Mobile,Electronics,2,8,Yes,No
+1115,Instagram Ads,Mobile,Electronics,12,6,No,No
+1116,Direct,Mobile,Beauty,6,17,No,No
+1117,Direct,Mobile,Home,10,10,Yes,No
+1118,Organic Search,Mobile,Clothing,11,6,Yes,No
+1119,Organic Search,Desktop,Clothing,2,2,Yes,No
+1120,Instagram Ads,Desktop,Clothing,5,10,Yes,No
+1121,Direct,Mobile,Home,8,18,Yes,No
+1122,Organic Search,Mobile,Beauty,12,5,No,No
+1123,Instagram Ads,Desktop,Home,4,8,No,No
+1124,Instagram Ads,Desktop,Beauty,11,8,No,No
+1125,Instagram Ads,Mobile,Home,6,8,No,No
+1126,Instagram Ads,Desktop,Clothing,12,4,Yes,No
+1127,Organic Search,Desktop,Beauty,8,17,No,No
+1128,Direct,Desktop,Home,3,14,Yes,Yes
+1129,Instagram Ads,Desktop,Home,10,7,No,No
+1130,Direct,Mobile,Clothing,2,2,Yes,Yes
+1131,Direct,Mobile,Beauty,2,15,No,No
+1132,Organic Search,Mobile,Clothing,2,18,Yes,No
+1133,Google Ads,Mobile,Electronics,9,20,No,No
+1134,Instagram Ads,Desktop,Home,4,19,No,No
+1135,Organic Search,Desktop,Clothing,5,12,Yes,Yes
+1136,Google Ads,Mobile,Beauty,5,13,No,No
+1137,Direct,Desktop,Clothing,11,5,Yes,Yes
+1138,Instagram Ads,Mobile,Home,11,3,No,No
+1139,Direct,Desktop,Beauty,3,11,No,No
+1140,Instagram Ads,Mobile,Beauty,8,3,Yes,Yes
+1141,Google Ads,Desktop,Electronics,9,1,Yes,No
+1142,Organic Search,Mobile,Electronics,9,19,Yes,Yes
+1143,Direct,Mobile,Home,10,10,Yes,Yes
+1144,Direct,Desktop,Beauty,3,19,Yes,No
+1145,Instagram Ads,Mobile,Clothing,2,17,Yes,No
+1146,Direct,Desktop,Beauty,5,18,Yes,No
+1147,Direct,Mobile,Home,10,6,Yes,No
+1148,Organic Search,Desktop,Electronics,9,17,Yes,No
+1149,Direct,Mobile,Beauty,5,16,Yes,Yes
+1150,Direct,Mobile,Home,8,11,No,No
+1151,Organic Search,Desktop,Clothing,5,19,Yes,No
+1152,Google Ads,Desktop,Clothing,7,14,Yes,No
+1153,Direct,Mobile,Electronics,5,13,No,No
+1154,Direct,Desktop,Beauty,12,4,Yes,No
+1155,Google Ads,Mobile,Beauty,2,2,Yes,Yes
+1156,Instagram Ads,Desktop,Electronics,5,4,Yes,Yes
+1157,Direct,Mobile,Home,2,20,Yes,Yes
+1158,Direct,Desktop,Beauty,6,16,Yes,No
+1159,Direct,Mobile,Electronics,10,15,No,No
+1160,Direct,Desktop,Home,3,11,No,No
+1161,Instagram Ads,Desktop,Home,10,16,Yes,Yes
+1162,Google Ads,Mobile,Electronics,10,16,Yes,No
+1163,Organic Search,Desktop,Electronics,11,7,Yes,No
+1164,Google Ads,Mobile,Home,9,1,Yes,No
+1165,Google Ads,Desktop,Home,12,14,No,No
+1166,Instagram Ads,Mobile,Electronics,8,13,Yes,Yes
+1167,Direct,Mobile,Clothing,10,13,Yes,No
+1168,Instagram Ads,Mobile,Beauty,6,8,Yes,No
+1169,Google Ads,Mobile,Clothing,6,15,Yes,Yes
+1170,Organic Search,Desktop,Home,4,17,No,No
+1171,Instagram Ads,Desktop,Home,9,9,Yes,Yes
+1172,Direct,Desktop,Home,10,12,Yes,No
+1173,Organic Search,Mobile,Clothing,12,15,Yes,Yes
+1174,Instagram Ads,Desktop,Home,7,20,Yes,Yes
+1175,Direct,Mobile,Electronics,7,1,No,No
+1176,Direct,Mobile,Home,9,14,Yes,Yes
+1177,Instagram Ads,Desktop,Electronics,2,7,Yes,No
+1178,Google Ads,Mobile,Clothing,7,19,Yes,Yes
+1179,Organic Search,Mobile,Electronics,4,13,No,No
+1180,Google Ads,Mobile,Beauty,12,3,No,No
+1181,Direct,Desktop,Electronics,9,20,No,No
+1182,Organic Search,Mobile,Electronics,11,17,Yes,Yes
+1183,Direct,Desktop,Beauty,9,4,Yes,No
+1184,Instagram Ads,Mobile,Clothing,11,11,Yes,No
+1185,Instagram Ads,Desktop,Electronics,9,4,Yes,Yes
+1186,Google Ads,Desktop,Home,2,7,No,No
+1187,Organic Search,Desktop,Home,3,9,Yes,No
+1188,Instagram Ads,Mobile,Beauty,10,6,Yes,Yes
+1189,Direct,Desktop,Clothing,11,14,Yes,No
+1190,Direct,Desktop,Home,8,1,No,No
+1191,Google Ads,Desktop,Beauty,6,8,No,No
+1192,Instagram Ads,Mobile,Home,3,16,No,No
+1193,Instagram Ads,Desktop,Clothing,7,15,Yes,Yes
+1194,Google Ads,Desktop,Home,9,14,Yes,No
+1195,Google Ads,Mobile,Clothing,4,9,No,No
+1196,Instagram Ads,Desktop,Home,5,2,No,No
+1197,Google Ads,Desktop,Electronics,5,14,Yes,Yes
+1198,Instagram Ads,Mobile,Beauty,11,7,Yes,Yes
+1199,Organic Search,Desktop,Home,11,18,Yes,Yes
+1200,Instagram Ads,Desktop,Electronics,5,11,Yes,No
+1201,Direct,Desktop,Home,3,6,Yes,No
+1202,Google Ads,Mobile,Clothing,2,19,Yes,Yes
+1203,Direct,Mobile,Electronics,7,1,No,No
+1204,Instagram Ads,Mobile,Clothing,7,1,Yes,Yes
+1205,Google Ads,Mobile,Home,4,3,No,No
+1206,Instagram Ads,Mobile,Home,5,13,Yes,Yes
+1207,Google Ads,Mobile,Beauty,6,20,Yes,Yes
+1208,Instagram Ads,Mobile,Beauty,10,13,Yes,No
+1209,Organic Search,Desktop,Electronics,12,2,Yes,No
+1210,Instagram Ads,Mobile,Home,7,5,No,No
+1211,Google Ads,Mobile,Clothing,9,6,No,No
+1212,Instagram Ads,Mobile,Clothing,12,16,Yes,Yes
+1213,Instagram Ads,Mobile,Home,6,1,Yes,No
+1214,Organic Search,Desktop,Clothing,11,1,Yes,Yes
+1215,Google Ads,Desktop,Beauty,6,2,Yes,Yes
+1216,Direct,Desktop,Clothing,9,12,Yes,No
+1217,Google Ads,Desktop,Home,3,16,No,No
+1218,Direct,Mobile,Electronics,8,2,Yes,Yes
+1219,Organic Search,Desktop,Beauty,7,10,Yes,No
+1220,Instagram Ads,Mobile,Beauty,5,4,Yes,No
+1221,Google Ads,Desktop,Clothing,11,3,Yes,Yes
+1222,Google Ads,Mobile,Electronics,5,5,Yes,No
+1223,Direct,Mobile,Beauty,9,11,No,No
+1224,Direct,Mobile,Clothing,8,9,Yes,No
+1225,Direct,Mobile,Electronics,12,16,No,No
+1226,Direct,Mobile,Beauty,11,16,No,No
+1227,Organic Search,Desktop,Clothing,7,3,No,No
+1228,Google Ads,Desktop,Home,9,6,Yes,Yes
+1229,Instagram Ads,Desktop,Home,12,18,Yes,No
+1230,Direct,Desktop,Home,4,2,No,No
+1231,Direct,Mobile,Home,7,14,Yes,Yes
+1232,Google Ads,Mobile,Electronics,7,4,Yes,Yes
+1233,Google Ads,Mobile,Home,11,14,No,No
+1234,Instagram Ads,Mobile,Electronics,5,17,Yes,Yes
+1235,Direct,Desktop,Clothing,3,3,No,No
+1236,Google Ads,Desktop,Clothing,11,2,Yes,Yes
+1237,Organic Search,Mobile,Beauty,2,2,Yes,Yes
+1238,Organic Search,Desktop,Electronics,5,19,No,No
+1239,Direct,Mobile,Electronics,9,1,No,No
+1240,Google Ads,Mobile,Electronics,3,10,Yes,No
+1241,Instagram Ads,Desktop,Electronics,2,19,No,No
+1242,Instagram Ads,Mobile,Electronics,12,20,No,No
+1243,Direct,Mobile,Home,3,1,Yes,Yes
+1244,Google Ads,Desktop,Home,9,14,Yes,No
+1245,Google Ads,Mobile,Beauty,7,9,No,No
+1246,Instagram Ads,Mobile,Clothing,11,11,No,No
+1247,Organic Search,Mobile,Electronics,5,11,Yes,No
+1248,Organic Search,Mobile,Home,4,6,Yes,Yes
+1249,Direct,Mobile,Electronics,12,14,No,No
+1250,Instagram Ads,Desktop,Home,10,2,No,No
+1251,Instagram Ads,Desktop,Electronics,5,4,No,No
+1252,Organic Search,Desktop,Home,8,11,Yes,Yes
+1253,Direct,Mobile,Clothing,11,18,No,No
+1254,Direct,Mobile,Clothing,7,19,Yes,No
+1255,Organic Search,Desktop,Clothing,8,11,No,No
+1256,Instagram Ads,Mobile,Electronics,6,17,Yes,Yes
+1257,Direct,Desktop,Beauty,11,2,Yes,No
+1258,Organic Search,Desktop,Electronics,11,5,Yes,Yes
+1259,Google Ads,Mobile,Clothing,10,3,Yes,Yes
+1260,Google Ads,Desktop,Home,3,3,Yes,Yes
+1261,Google Ads,Mobile,Home,9,19,No,No
+1262,Google Ads,Desktop,Home,6,19,Yes,No
+1263,Google Ads,Desktop,Electronics,8,16,Yes,No
+1264,Google Ads,Mobile,Home,2,5,No,No
+1265,Google Ads,Mobile,Electronics,7,11,Yes,Yes
+1266,Instagram Ads,Mobile,Electronics,4,1,No,No
+1267,Organic Search,Desktop,Electronics,12,20,Yes,Yes
+1268,Organic Search,Desktop,Beauty,11,9,No,No
+1269,Google Ads,Desktop,Home,2,4,Yes,No
+1270,Organic Search,Desktop,Home,2,12,Yes,Yes
+1271,Google Ads,Desktop,Home,4,3,Yes,Yes
+1272,Instagram Ads,Desktop,Clothing,8,6,No,No
+1273,Organic Search,Desktop,Home,3,9,Yes,No
+1274,Organic Search,Desktop,Home,8,8,Yes,No
+1275,Instagram Ads,Mobile,Clothing,11,1,Yes,No
+1276,Direct,Desktop,Electronics,4,18,No,No
+1277,Instagram Ads,Mobile,Clothing,10,2,Yes,Yes
+1278,Organic Search,Desktop,Clothing,11,11,Yes,No
+1279,Organic Search,Mobile,Home,3,17,Yes,Yes
+1280,Organic Search,Desktop,Beauty,11,12,Yes,No
+1281,Direct,Mobile,Beauty,9,12,No,No
+1282,Google Ads,Desktop,Home,4,7,Yes,Yes
+1283,Direct,Desktop,Electronics,10,5,No,No
+1284,Google Ads,Desktop,Beauty,4,3,No,No
+1285,Organic Search,Mobile,Electronics,5,17,Yes,No
+1286,Google Ads,Mobile,Clothing,10,17,No,No
+1287,Instagram Ads,Mobile,Home,4,4,No,No
+1288,Instagram Ads,Desktop,Beauty,2,10,No,No
+1289,Organic Search,Mobile,Beauty,7,16,Yes,Yes
+1290,Google Ads,Mobile,Clothing,6,3,No,No
+1291,Google Ads,Desktop,Clothing,4,20,Yes,No
+1292,Organic Search,Mobile,Electronics,10,12,No,No
+1293,Direct,Mobile,Home,5,13,Yes,No
+1294,Google Ads,Mobile,Beauty,5,13,Yes,No
+1295,Organic Search,Mobile,Electronics,11,17,Yes,Yes
+1296,Instagram Ads,Desktop,Home,10,19,Yes,No
+1297,Organic Search,Desktop,Beauty,8,15,No,No
+1298,Organic Search,Mobile,Home,11,6,Yes,Yes
+1299,Instagram Ads,Mobile,Beauty,10,13,Yes,No
+1300,Direct,Desktop,Electronics,2,8,No,No
